@@ -44,6 +44,9 @@ I'm **CLARE**, an independent security researcher, system architect, and the fou
 *   🎮 **Going Future** —— Indie game in development.
 *   📝 **Space Country** —— Original novel, exploring a "vast world".
 
+**🗄️ Archived Project (Architectural Milestone):**
+*   🛡️ **[Chronos Seal](https://github.com/CrCLARE/Chronos-Seal)** —— Runtime protection for RM MV/MZ (C++ native layer, zero-knowledge keys, CSDP incremental patches). *(Archived, but paved the way for zero-trust infrastructure)*
+
 **🧗 Hardcore Achievements:**
 CVE AWG Member · ORCID [0009-0005-1852-4157](https://orcid.org/0009-0005-1852-4157) · Hackintosh OpenCore · 3DS Hacking · N-API Cross-Version Compilation · Surviving AIGC Copyright Reviews
 
