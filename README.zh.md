@@ -44,6 +44,9 @@
 *   🎮 **Going Future（征途）** —— 独立游戏制作中。
 *   📝 **《宇宙乡·纪》** —— 原创小说，探索“广阔世界”。
 
+**🗄️ 荣誉归档项目 (Archived):**
+*   🛡️ **[Chronos Seal](https://github.com/CrCLARE/Chronos-Seal)** —— RM MV/MZ 运行时保护方案（C++底层、零知识密钥、CSDP增量补丁）。*（架构里程碑，为后续零信任基建奠定基础）*
+
 **🧗 折腾过的硬核成就：**
 MITRE CVE AWG 成员 · ORCID [0009-0005-1852-4157](https://orcid.org/0009-0005-1852-4157) · 黑苹果 OpenCore · 3DS 破解 · N-API 跨版本编译 · 在 AIGC 版权审查中幸存
 
